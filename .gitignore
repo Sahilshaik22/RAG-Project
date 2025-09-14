@@ -1,0 +1,9 @@
+audio_chunks/
+audios/
+videos/
+merged_jsons/
+unused/
+embeddings.joblib
+*.pkl
+*.csv
+*.json
